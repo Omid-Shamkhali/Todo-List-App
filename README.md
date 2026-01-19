@@ -3,6 +3,10 @@
 A simple and clean Todo List application built with HTML, CSS, JavaScript, and Bootstrap.
 You can add new tasks and remove completed ones dynamically without page reload.
 
+🔗 Live Demo
+--
+[![Live Demo](https://img.shields.io/badge/Demo-Live-brightgreen?style=for-the-badge)](https://omid-shamkhali.github.io/Todo-List-App/)
+
 🚀 Features
 --
 Add new todos by pressing Enter
@@ -27,9 +31,7 @@ Bootstrap 4
 
 Font Awesome
 
-🔗 Live Demo
---
-[![Live Demo](https://img.shields.io/badge/Demo-Live-brightgreen?style=for-the-badge)](https://omid-shamkhali.github.io/Todo-List-App/)
+
 
 
 📂 How to Run
